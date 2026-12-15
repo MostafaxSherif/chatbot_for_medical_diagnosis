@@ -2,11 +2,15 @@
 
 An educational LLM chatbot prototype that retrieves information from medical PDF documents and presents answers through a Streamlit interface.
 
+## Watch the demonstration
+
+[Watch the 46-second graduation project demo](https://github.com/MostafaxSherif/chatbot_for_medical_diagnosis/blob/master/Video%20Project.mp4). The recording shows the local Streamlit interface accepting questions, displaying generated responses and showing PDF source excerpts. This is a recorded prototype demonstration, rather than a hosted application.
+
 ## How it works
 
 1. `Index_VDB.py` loads PDFs from `Docs/` and splits them into text chunks.
 2. Hugging Face `all-mpnet-base-v2` embeddings are persisted to Chroma under `VDB/medicalDocs/`.
-3. `app.py` loads a local LLaMA model with CTransformers.
+3. `app.py` loads a local LLaMA 2 7B Chat model with CTransformers.
 4. A LangChain RetrievalQA chain retrieves document context, generates an answer and displays retrieved source material.
 
 ## Stack
